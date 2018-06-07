@@ -7,6 +7,7 @@ TPPL currently has 15 instructions:
 * **TRASH**: Push whatever is in HOLD to the top of the TRASH stack.
 * **DISCARD**: Empty HOLD.
 * **TAKE n**: Pop the item with index n in the TRASH stack and put it in HOLD.
+* **COPY n**: Just like TAKE, but it doesn't pop the value from TRASH.
 * **APPEND**: Take the values in HOLD and push them to the bottom of the main stack as individual values.
 * **EXIT**: Terminate the program.
 * **CHECK s YES? n**: If the toilet paper in HOLD is equal to sequence s, then go to line n. If s is an integer larger than 3, compare with the sequence in TRASH at index s-3.
