@@ -11,6 +11,7 @@ TPPL currently has 15 instructions:
 * **EXIT**: Terminate the program.
 * **CHECK s YES? n**: If the toilet paper in HOLD is equal to sequence s, then go to line n. If s is an integer larger than 3, compare with the sequence in TRASH at index s-3.
 * **JUMP n**: Go to line N.
+* **SPIN n**: Go N lines down. If N is negative, go N lines up.
 * **SET**: Set the current visible item of the main stack to a user input (Integer 0 to 2).
 * **GET**: Get an ASCII input, convert it to ternary, and push the values to the bottom of the stack.
 * **FLUSH**: Output 1 ASCII character from the sequence in HOLD.
